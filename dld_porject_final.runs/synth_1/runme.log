@@ -1,0 +1,612 @@
+
+*** Running vivado
+    with args -log top_level.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_level.tcl
+
+
+
+****** Vivado v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source top_level.tcl -notrace
+Command: synth_design -top top_level -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 23836
+WARNING: [Synth 8-992] ascii_char is already implicitly declared earlier [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/ascii_test.v:100]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:116]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:117]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:118]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:154]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:154]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:155]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:156]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:156]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:158]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:158]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:161]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:161]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:161]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:162]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:162]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:162]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:163]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:163]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:163]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:169]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:169]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:169]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:170]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:170]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:170]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:171]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:171]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:171]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:172]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:172]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:172]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:183]
+WARNING: [Synth 8-6901] identifier 'counter_limit_joy_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:183]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:184]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:185]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:185]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:187]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:187]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:191]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:191]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:193]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:193]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:195]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:195]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:197]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:197]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:199]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:199]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:201]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:201]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:203]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:203]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:212]
+WARNING: [Synth 8-6901] identifier 'toggle' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:213]
+WARNING: [Synth 8-6901] identifier 'toggle_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:216]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:217]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:218]
+WARNING: [Synth 8-6901] identifier 'counter_limit_0' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:218]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:219]
+WARNING: [Synth 8-6901] identifier 'duty_counter' is used before its declaration [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:219]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1025.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_level' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:3]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter BAUD_RATE bound to: 9600 - type: integer 
+	Parameter CLOCKS_PER_BIT bound to: 10416 - type: integer 
+	Parameter TIMEOUT_THRESHOLD bound to: 500000000 - type: integer 
+	Parameter IDLE bound to: 2'b00 
+	Parameter ULTRASONIC bound to: 2'b01 
+	Parameter JOYSTICK bound to: 2'b10 
+	Parameter MUSIC bound to: 2'b11 
+	Parameter AUDIO_STABLE_THRESHOLD bound to: 1000000 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/uart_tx.v:3]
+	Parameter CLOCKS_PER_BIT bound to: 10416 - type: integer 
+	Parameter IDLE bound to: 3'b000 
+	Parameter START bound to: 3'b001 
+	Parameter DATA bound to: 3'b010 
+	Parameter STOP bound to: 3'b011 
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (1#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/uart_tx.v:3]
+WARNING: [Synth 8-7071] port 'tx_done' of module 'uart_tx' is unconnected for instance 'uart_transmitter' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:237]
+WARNING: [Synth 8-7023] instance 'uart_transmitter' of module 'uart_tx' has 6 connections declared, but only 5 given [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:237]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/uart_rx.v:3]
+	Parameter CLOCKS_PER_BIT bound to: 10416 - type: integer 
+	Parameter IDLE bound to: 0 - type: integer 
+	Parameter START bound to: 1 - type: integer 
+	Parameter DATA bound to: 2 - type: integer 
+	Parameter STOP bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (2#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/uart_rx.v:3]
+INFO: [Synth 8-6157] synthesizing module 'BitstreamROM' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:1]
+INFO: [Synth 8-3876] $readmem data file 'audio0.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:26]
+INFO: [Synth 8-3876] $readmem data file 'audio1.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:27]
+INFO: [Synth 8-3876] $readmem data file 'audio2.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:28]
+INFO: [Synth 8-3876] $readmem data file 'audio3.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:29]
+INFO: [Synth 8-3876] $readmem data file 'audio4.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:30]
+INFO: [Synth 8-3876] $readmem data file 'audio5.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:31]
+INFO: [Synth 8-3876] $readmem data file 'audio6.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:32]
+INFO: [Synth 8-3876] $readmem data file 'audio7.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:33]
+INFO: [Synth 8-3876] $readmem data file 'audio8.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:34]
+INFO: [Synth 8-3876] $readmem data file 'audio9.coe' is read successfully [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:35]
+INFO: [Synth 8-6155] done synthesizing module 'BitstreamROM' (3#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BitstreamROM.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ultrasonic_display' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/Ultrasonic.v:2]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter TRIG_PULSE_US bound to: 10 - type: integer 
+	Parameter SOUND_SPEED bound to: 34300 - type: integer 
+	Parameter TIMEOUT bound to: 10000000 - type: integer 
+	Parameter IDLE bound to: 2'b00 
+	Parameter TRIG bound to: 2'b01 
+	Parameter WAIT_ECHO bound to: 2'b10 
+	Parameter COMPUTE bound to: 2'b11 
+INFO: [Synth 8-6155] done synthesizing module 'ultrasonic_display' (4#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/Ultrasonic.v:2]
+INFO: [Synth 8-6157] synthesizing module 'XADCdemo' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/XADC_demo.v:2]
+INFO: [Synth 8-6157] synthesizing module 'xadc_wiz_0' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/xadc_wiz_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'XADC' [D:/Xilinx/Vivado/2020.1/scripts/rt/data/unisim_comp.v:82207]
+	Parameter INIT_40 bound to: 16'b0000000000000000 
+	Parameter INIT_41 bound to: 16'b0010000110101111 
+	Parameter INIT_42 bound to: 16'b0000010000000000 
+	Parameter INIT_43 bound to: 16'b0000000000000000 
+	Parameter INIT_44 bound to: 16'b0000000000000000 
+	Parameter INIT_45 bound to: 16'b0000000000000000 
+	Parameter INIT_46 bound to: 16'b0000000000000000 
+	Parameter INIT_47 bound to: 16'b0000000000000000 
+	Parameter INIT_48 bound to: 16'b0000000000000000 
+	Parameter INIT_49 bound to: 16'b1100000011000000 
+	Parameter INIT_4A bound to: 16'b0000000000000000 
+	Parameter INIT_4B bound to: 16'b0000000000000000 
+	Parameter INIT_4C bound to: 16'b0000000000000000 
+	Parameter INIT_4D bound to: 16'b0000000000000000 
+	Parameter INIT_4E bound to: 16'b0000000000000000 
+	Parameter INIT_4F bound to: 16'b0000000000000000 
+	Parameter INIT_50 bound to: 16'b1011010111101101 
+	Parameter INIT_51 bound to: 16'b0101011111100100 
+	Parameter INIT_52 bound to: 16'b1010000101000111 
+	Parameter INIT_53 bound to: 16'b1100101000110011 
+	Parameter INIT_54 bound to: 16'b1010100100111010 
+	Parameter INIT_55 bound to: 16'b0101001011000110 
+	Parameter INIT_56 bound to: 16'b1001010101010101 
+	Parameter INIT_57 bound to: 16'b1010111001001110 
+	Parameter INIT_58 bound to: 16'b0101100110011001 
+	Parameter INIT_59 bound to: 16'b0000000000000000 
+	Parameter INIT_5A bound to: 16'b0000000000000000 
+	Parameter INIT_5B bound to: 16'b0000000000000000 
+	Parameter INIT_5C bound to: 16'b0101000100010001 
+	Parameter INIT_5D bound to: 16'b0000000000000000 
+	Parameter INIT_5E bound to: 16'b0000000000000000 
+	Parameter INIT_5F bound to: 16'b0000000000000000 
+	Parameter IS_CONVSTCLK_INVERTED bound to: 1'b0 
+	Parameter IS_DCLK_INVERTED bound to: 1'b0 
+	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
+	Parameter SIM_MONITOR_FILE bound to: design.txt - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'XADC' (5#1) [D:/Xilinx/Vivado/2020.1/scripts/rt/data/unisim_comp.v:82207]
+INFO: [Synth 8-6155] done synthesizing module 'xadc_wiz_0' (6#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/xadc_wiz_0.v:53]
+WARNING: [Synth 8-7071] port 'eos_out' of module 'xadc_wiz_0' is unconnected for instance 'XLXI_7' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/XADC_demo.v:21]
+WARNING: [Synth 8-7023] instance 'XLXI_7' of module 'xadc_wiz_0' has 22 connections declared, but only 21 given [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/XADC_demo.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'XADCdemo' (7#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/XADC_demo.v:2]
+INFO: [Synth 8-6157] synthesizing module 'vga_controller' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/vga_controller.v:1]
+	Parameter HD bound to: 640 - type: integer 
+	Parameter HF bound to: 48 - type: integer 
+	Parameter HB bound to: 16 - type: integer 
+	Parameter HR bound to: 96 - type: integer 
+	Parameter HMAX bound to: 799 - type: integer 
+	Parameter VD bound to: 480 - type: integer 
+	Parameter VF bound to: 10 - type: integer 
+	Parameter VB bound to: 33 - type: integer 
+	Parameter VR bound to: 2 - type: integer 
+	Parameter VMAX bound to: 524 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (8#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/vga_controller.v:1]
+INFO: [Synth 8-6157] synthesizing module 'bin2bcd' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BIN_to_BCD.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'bin2bcd' (9#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/BIN_to_BCD.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ascii_test' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/ascii_test.v:3]
+	Parameter IDLE bound to: 2'b00 
+	Parameter ULTRASONIC bound to: 2'b01 
+	Parameter JOYSTICK bound to: 2'b10 
+	Parameter MUSIC bound to: 2'b11 
+INFO: [Synth 8-6157] synthesizing module 'ascii_rom' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/ascii_rom.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'ascii_rom' (10#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/ascii_rom.v:22]
+INFO: [Synth 8-6157] synthesizing module 'title_buffer' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/title_buffer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'title_buffer' (11#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/title_buffer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'control_buffer' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/control_buffer.v:3]
+	Parameter IDLE bound to: 2'b00 
+	Parameter ULTRASONIC bound to: 2'b01 
+	Parameter JOYSTICK bound to: 2'b10 
+	Parameter MUSIC bound to: 2'b11 
+INFO: [Synth 8-6155] done synthesizing module 'control_buffer' (12#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/control_buffer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'freq_buffer' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/freq_buffer.v:1]
+	Parameter IDLE bound to: 2'b00 
+	Parameter ULTRASONIC bound to: 2'b01 
+	Parameter JOYSTICK bound to: 2'b10 
+	Parameter MUSIC bound to: 2'b11 
+INFO: [Synth 8-6155] done synthesizing module 'freq_buffer' (13#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/freq_buffer.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ascii_test' (14#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/ascii_test.v:3]
+INFO: [Synth 8-6157] synthesizing module 'seven_segment_controller' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment_controller.v:1]
+INFO: [Synth 8-226] default block is never used [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment_controller.v:35]
+INFO: [Synth 8-6157] synthesizing module 'seven_segment_decoder' [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'seven_segment_decoder' (15#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment.v:1]
+INFO: [Synth 8-226] default block is never used [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment_controller.v:54]
+INFO: [Synth 8-6155] done synthesizing module 'seven_segment_controller' (16#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/seven_segment_controller.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'top_level' (17#1) [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/sources_1/new/topLevelModule.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1025.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1025.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1025.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 1025.406 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/constrs_1/new/pins.xdc]
+Finished Parsing XDC File [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/constrs_1/new/pins.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/Tech Projects/dld_porject_final/dld_porject_final.srcs/constrs_1/new/pins.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_level_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_level_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1100.805 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1100.805 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1100.805 ; gain = 75.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1100.805 ; gain = 75.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1100.805 ; gain = 75.398
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_rx'
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ultrasonic_display'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                              000
+                   START |                               01 |                              001
+                    DATA |                               10 |                              010
+                    STOP |                               11 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                               00
+                   START |                               01 |                               01
+                    DATA |                               10 |                               10
+                    STOP |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                               00
+                    TRIG |                               01 |                               01
+               WAIT_ECHO |                               10 |                               10
+                 COMPUTE |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ultrasonic_display'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1100.805 ; gain = 75.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   33 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 10    
+	   2 Input   26 Bit       Adders := 2     
+	   2 Input   20 Bit       Adders := 3     
+	   2 Input   14 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 1     
+	   3 Input   12 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 6     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 179   
+	   2 Input    3 Bit       Adders := 4     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               33 Bit    Registers := 1     
+	               32 Bit    Registers := 2     
+	               26 Bit    Registers := 2     
+	               20 Bit    Registers := 2     
+	               16 Bit    Registers := 1     
+	               14 Bit    Registers := 1     
+	               13 Bit    Registers := 10    
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 5     
+	                7 Bit    Registers := 59    
+	                6 Bit    Registers := 7     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 15    
++---Multipliers : 
+	              12x32  Multipliers := 1     
+	               5x32  Multipliers := 4     
+	               4x32  Multipliers := 1     
+	               8x30  Multipliers := 1     
+	               4x30  Multipliers := 1     
+	              22x32  Multipliers := 1     
+	               7x32  Multipliers := 1     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   33 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 7     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   30 Bit        Muxes := 4     
+	   2 Input   28 Bit        Muxes := 2     
+	   3 Input   26 Bit        Muxes := 1     
+	   2 Input   26 Bit        Muxes := 3     
+	   2 Input   23 Bit        Muxes := 1     
+	   2 Input   22 Bit        Muxes := 7     
+	   2 Input   20 Bit        Muxes := 3     
+	   4 Input   16 Bit        Muxes := 1     
+	   2 Input   15 Bit        Muxes := 24    
+	   2 Input   14 Bit        Muxes := 2     
+	   4 Input   14 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 5     
+	   4 Input   10 Bit        Muxes := 4     
+	   2 Input    9 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	  11 Input    7 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 18    
+	  15 Input    7 Bit        Muxes := 1     
+	   3 Input    7 Bit        Muxes := 3     
+	   4 Input    7 Bit        Muxes := 5     
+	  42 Input    7 Bit        Muxes := 1     
+	  16 Input    7 Bit        Muxes := 1     
+	 512 Input    6 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 144   
+	 512 Input    4 Bit        Muxes := 1     
+	  16 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   4 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 4     
+	 512 Input    2 Bit        Muxes := 1     
+	  16 Input    2 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 18    
+	   2 Input    1 Bit        Muxes := 21    
+	  16 Input    1 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register addr_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+DSP Report: Generating DSP base_height1, operation Mode is: A*(B:0x64).
+DSP Report: operator base_height1 is absorbed into DSP base_height1.
+DSP Report: Generating DSP freq_scaling0, operation Mode is: (A:0x3d0900)*B.
+DSP Report: operator freq_scaling0 is absorbed into DSP freq_scaling0.
+DSP Report: operator freq_scaling0 is absorbed into DSP freq_scaling0.
+DSP Report: Generating DSP freq_scaling0, operation Mode is: (PCIN>>17)+(A:0x3d0900)*B.
+DSP Report: operator freq_scaling0 is absorbed into DSP freq_scaling0.
+DSP Report: operator freq_scaling0 is absorbed into DSP freq_scaling0.
+DSP Report: Generating DSP duty_on_limit0, operation Mode is: (A:0x3d0900)*B.
+DSP Report: operator duty_on_limit0 is absorbed into DSP duty_on_limit0.
+DSP Report: Generating DSP duty_ratio1, operation Mode is: A*(B:0x64).
+DSP Report: operator duty_ratio1 is absorbed into DSP duty_ratio1.
+DSP Report: Generating DSP relay_control3, operation Mode is: A*B.
+DSP Report: operator relay_control3 is absorbed into DSP relay_control3.
+DSP Report: operator relay_control3 is absorbed into DSP relay_control3.
+DSP Report: Generating DSP relay_control3, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator relay_control3 is absorbed into DSP relay_control3.
+DSP Report: operator relay_control3 is absorbed into DSP relay_control3.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:04 ; elapsed = 00:02:09 . Memory (MB): peak = 1195.434 ; gain = 170.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping	Report
++-------------+------------------+---------------+----------------+
+|Module Name  | RTL Object       | Depth x Width | Implemented As | 
++-------------+------------------+---------------+----------------+
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 4096x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|BitstreamROM | p_0_out          | 2048x7        | LUT            | 
+|ascii_test   | rom/addr_reg_reg | 2048x8        | Block RAM      | 
++-------------+------------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping	Report (see note below)
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping               | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ascii_test  | A*(B:0x64)                | 20     | 7      | -      | -      | 27     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | (A:0x3d0900)*B            | 23     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | (PCIN>>17)+(A:0x3d0900)*B | 23     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | (A:0x3d0900)*B            | 22     | 7      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | A*(B:0x64)                | 20     | 7      | -      | -      | 27     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | A*B                       | 24     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|top_level   | (PCIN>>17)+A*B            | 15     | 6      | -      | -      | 15     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:16 ; elapsed = 00:02:21 . Memory (MB): peak = 1195.434 ; gain = 170.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:18 ; elapsed = 00:02:23 . Memory (MB): peak = 1195.434 ; gain = 170.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance display/rom/addr_reg_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:23 ; elapsed = 00:02:29 . Memory (MB): peak = 1260.977 ; gain = 235.570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:28 ; elapsed = 00:02:34 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:28 ; elapsed = 00:02:34 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:28 ; elapsed = 00:02:34 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:29 ; elapsed = 00:02:34 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:29 ; elapsed = 00:02:35 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:29 ; elapsed = 00:02:35 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     2|
+|2     |CARRY4   |  1038|
+|3     |DSP48E1  |     7|
+|4     |LUT1     |   248|
+|5     |LUT2     |  1345|
+|6     |LUT3     |  1756|
+|7     |LUT4     |  1498|
+|8     |LUT5     |   893|
+|9     |LUT6     |  3262|
+|10    |MUXF7    |   805|
+|11    |MUXF8    |   259|
+|12    |RAMB18E1 |     1|
+|13    |XADC     |     1|
+|14    |FDCE     |   282|
+|15    |FDPE     |     4|
+|16    |FDRE     |   313|
+|17    |IBUF     |     8|
+|18    |OBUF     |    37|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:29 ; elapsed = 00:02:35 . Memory (MB): peak = 1266.730 ; gain = 241.324
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 20 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:17 ; elapsed = 00:02:32 . Memory (MB): peak = 1266.730 ; gain = 165.926
+Synthesis Optimization Complete : Time (s): cpu = 00:02:29 ; elapsed = 00:02:35 . Memory (MB): peak = 1266.730 ; gain = 241.324
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.146 . Memory (MB): peak = 1266.730 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2111 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1266.730 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+70 Infos, 85 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:37 ; elapsed = 00:02:44 . Memory (MB): peak = 1266.730 ; gain = 241.324
+INFO: [Common 17-1381] The checkpoint 'E:/Tech Projects/dld_porject_final/dld_porject_final.runs/synth_1/top_level.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_level_utilization_synth.rpt -pb top_level_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon May 19 12:25:14 2025...
